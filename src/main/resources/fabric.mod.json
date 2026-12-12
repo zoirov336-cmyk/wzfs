@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "wzf_visual",
+  "version": "${version}",
+  "name": "WZF_VISUAL",
+  "description": "High-FPS survival & PvP visual mod for Minecraft 1.21.4 featuring Fiery Wings, 3D Lion Pet, New Year & Winter cosmetics, and ClickGUI.",
+  "authors": ["WZF_VISUAL Studio"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/wzf_visual/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "uz.wzf.visual.WzfVisualClient"
+    ]
+  },
+  "mixins": [
+    "wzf_visual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
